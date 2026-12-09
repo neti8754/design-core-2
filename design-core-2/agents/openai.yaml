@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Core 2.0"
+  short_description: "Build and approve shadcn web prototypes"
+  default_prompt: "Use $design-core-2 to build and publish my interactive web sketch."
